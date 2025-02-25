@@ -20,6 +20,8 @@ Backend Architecture: Layered architecture (SoC)
 
 Frontend Architecture: Model-View-Presenter
 
+Bransch naming convention: functionality based
+
 ***
 
 ## API-Gateway Service: [port 8081]
