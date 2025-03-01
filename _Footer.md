@@ -26,7 +26,7 @@ Backend layer naming convention: Lower case
 
 Backend class naming convention: Start with uppercase + camelcase
 
-Backend comment convetion: Java doc for all public methods
+Backend comment convention: Java doc for all public methods
 
 Frontend comment convention: Doc comments for exported functions 
 
