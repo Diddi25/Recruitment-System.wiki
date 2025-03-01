@@ -4,9 +4,9 @@ Frontend Language: Javascript
 
 Build Tool: Maven
 
-Java framework: Spring Boot
+Java management framework: Spring Boot
 
-Javascript Framework: Vue.js 3
+Javascript management Framework: Vue.js 3
 
 JS Package Management: Node.js
 
@@ -20,7 +20,17 @@ Backend Architecture: Layered architecture (SoC)
 
 Frontend Architecture: Model-View-Presenter
 
-Bransch naming convention: functionality based
+Branch naming convention: Functionality based
+
+Backend layer naming convention: Lower case
+
+Backend class naming convention: Start with uppercase + camelcase
+
+Backend comment convetion: Java doc for all public methods
+
+Frontend comment convention: Doc comments for exported functions 
+
+Logging convention: uses Slf4j for logging in controller
 
 ***
 
