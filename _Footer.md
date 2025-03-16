@@ -1,9 +1,9 @@
-**Github**
+## Github
 Each team member works on a separate branch during the implementation of individual microservices. We should merge each branch into the master branch during the weekly team meetings and test that the functionality works as intended.
 
-**Frontend**
+## Frontend
 
-Summary
+### Summary
 The frontend application utilizes Vite and Vue.js to enable the user to interact with the web application. The frontend application utilizes a model-view-presenter (MVP) architectural pattern. 
 Naming convention
 The naming convention used for all JavaScript code is Camel case: https://developer.mozilla.org/en-US/docs/Glossary/Camel_case
