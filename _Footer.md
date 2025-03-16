@@ -26,6 +26,7 @@ Each browser should be tested when merging a branch into the main branch, as wel
 
 When a user with missing data tries to log in with their username and password, they will be redirected to a page with a “registration form”, enabling them to enter the missing data. If a user has a registered email-address in the database, they can reset their username and password through email, by first pressing a “reset user credentials/forgotten password” button on the login-page. This will allow them to access a page where they can submit their new user credentials.
 
+### Project Technologies and Conventions
 
 Backend Language: Java v.17
 
