@@ -3,26 +3,26 @@ Each team member works on a separate branch during the implementation of individ
 
 ## Frontend
 
-#### Summary
+### Summary
 The frontend application utilizes Vite and Vue.js to enable the user to interact with the web application. The frontend application utilizes a model-view-presenter (MVP) architectural pattern. 
 
-#### Naming convention
+### Naming convention
 The naming convention used for all JavaScript code is Camel case: https://developer.mozilla.org/en-US/docs/Glossary/Camel_case
 
-#### Documentation
+### Documentation
 The documentation for the JavaScript consists of JSDoc comments that explain each public function and definition of variables.
 
-#### Supported browsers
-**Chrome**, Version 133.0.6943.55
-**Safari**, Version 17.6 
-**Edge**, Version 133.0.3065.69
-**Firefox**, Version 129.0.1
+### Supported browsers
+**Chrome**, Version 133.0.6943.55 <br> 
+**Safari**, Version 17.6 <br> 
+**Edge**, Version 133.0.3065.69 <br> 
+**Firefox**, Version 129.0.1 <br> 
 
-#### Procedure for testing browser support
+### Procedure for testing browser support
 Each browser should be tested when merging a branch into the main branch, as well as when deploying the web application.
 
 
-#### Proposed solution for restoring missing data in the database
+### Proposed solution for restoring missing data in the database
 
 When a user with missing data tries to log in with their username and password, they will be redirected to a page with a “registration form”, enabling them to enter the missing data. If a user has a registered email-address in the database, they can reset their username and password through email, by first pressing a “reset user credentials/forgotten password” button on the login-page. This will allow them to access a page where they can submit their new user credentials.
 
