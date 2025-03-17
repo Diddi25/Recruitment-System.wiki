@@ -1,6 +1,18 @@
 ## Github
 Each team member works on a separate branch during the implementation of individual microservices. We should merge each branch into the master branch during the weekly team meetings and test that the functionality works as intended.
 
+## Application Architecture
+Microservice with REST API in JSON format. 
+
+## Cloud platform
+AWS, deployed on a Linux computer as an EC2 instance of type t3.micro.
+
+## CI/CD tool and containerization 
+Each service is wrapped in a docker image and deployed with the Github Actions pipeline.
+
+## Authentication and Authorization method
+JSON Web Token
+
 ## Frontend
 
 ### Summary
